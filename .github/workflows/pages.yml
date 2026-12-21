@@ -6,6 +6,10 @@ on:
   pull_request:
   workflow_dispatch:
 
+# Standardrechte des Tokens: nur lesen. Der Deployment-Job setzt seine eigenen Rechte weiter unten.
+permissions:
+  contents: read
+
 # Ein laufendes Deployment nicht abwürgen, aber überholte Läufe verwerfen.
 concurrency:
   group: pages
